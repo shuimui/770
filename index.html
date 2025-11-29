@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>崽子超酷</title>
+    <style>
+        * {margin: 0;padding: 0;box-sizing: border-box;font-family: "Microsoft Yahei", sans-serif;}
+        body {background-color: #fff;display: flex;flex-direction: column;align-items: center;justify-content: center;min-height: 100vh;padding: 20px;}
+        .logo {width: 60px;height: 60px;border-radius: 50%;overflow: hidden;margin-bottom: 15px;}
+        .logo img {width: 100%;height: 100%;object-fit: cover;}
+        .title {font-size: 20px;color: #333;margin-bottom: 30px;}
+        .progress {width: 200px;height: 4px;background-color: #eee;border-radius: 2px;margin-bottom: 20px;overflow: hidden;}
+        .progress-bar {width: 0%;height: 100%;background-color: #ff4488;border-radius: 2px;animation: none;}
+        .enter-btn {padding: 8px 25px;background-color: #ff4488;color: #fff;border: none;border-radius: 20px;font-size: 14px;cursor: pointer;margin-bottom: 30px;position: relative;overflow: hidden;}
+        .enter-btn::after {content: "";position: absolute;top: 0;left: -100%;width: 100%;height: 100%;background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);animation: shine 2s infinite;}
+        .info-box {width: 280px;border: 1px solid #eee;border-radius: 4px;overflow: hidden;}
+        .info-row {display: flex;padding: 8px 12px;border-bottom: 1px solid #eee;font-size: 12px;}
+        .info-row:last-child {border-bottom: none;}
+        .info-label {color: #999;width: 80px;}
+        .info-content {color: #ff4444;}
+        @keyframes progress {0% { width: 0%; }100% { width: 100%; }}
+        @keyframes shine {100% { left: 100%; }}
+        @media (min-width: 768px) {.logo {width: 80px;height: 80px;}
+            .title {font-size: 28px;}
+            .progress {width: 300px;height: 6px;}
+            .enter-btn {padding: 12px 35px;font-size: 18px;border-radius: 30px;}
+            .info-box {width: 400px;}
+            .info-row {padding: 12px 18px;font-size: 14px;}
+            .info-label {width: 100px;}}
+@media (min-width: 1200px) {
+            .logo {width: 100px;height: 100px;}
+            .title {font-size: 32px;margin-bottom: 40px;}
+            .progress {width: 400px;}
+            .enter-btn {padding: 15px 40px;font-size: 20px;}
+            .info-box {width: 500px;}
+            .info-row {padding: 15px 20px;font-size: 16px;}
+            .info-label {width: 120px;}}
+    </style>
+</head>
+<body>
+    <div class="logo">
+    <!-- 这里填头像链接 -->
+        <img src="https://pan.imgbed.link/file/289965" alt="头像">
+    </div>
+    <!-- 这里填写是名称 -->
+    <div class="title">--《崽子超酷》--</div>
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+    <button class="enter-btn" id="jumpBtn">点击跳转</button>
+    <div class="info-box">
+        <div class="info-row">
+            <span class="info-label">防丢地址</span>
+            <!--这里填防丢失链接-->
+            <span class="info-content">https://shuimui.github.io/770</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">温馨提示</span>
+            <!--这里填介绍-->
+            <span class="info-content">崽子超酷闲鱼有物</span>
+        </div>
+    </div>
+
+    <script>
+        const jumpBtn = document.getElementById('jumpBtn');
+        const progressBar = document.querySelector('.progress-bar');
+        
+        jumpBtn.addEventListener('click', () => {
+            jumpBtn.textContent = '正在跳转';
+            jumpBtn.disabled = true;
+            progressBar.style.animation = 'progress 2s ease-in-out forwards';
+            
+            setTimeout(() => {
+            //这里跳转链接
+            //👇👇👇👇
+                window.location.href ="https://m.tb.cn/h.Sz128rA?tk=lxKpfLiW49O CA381";
+                //🖕🖕🖕
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
